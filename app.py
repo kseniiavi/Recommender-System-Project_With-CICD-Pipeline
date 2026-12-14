@@ -11,11 +11,12 @@ Features:
 """
 
 import sys
+
 from prompt_toolkit import prompt
 from prompt_toolkit.completion import Completer, Completion
 from prompt_toolkit.styles import Style
 
-from resolver import resolve_all, get_all_completion_candidates
+from resolver import get_all_completion_candidates, resolve_all
 from step4_recommender import recommend
 
 # Custom completer for prompt_toolkit that provides live autocomplete suggestions for symptoms.
@@ -175,17 +176,17 @@ def run():
             print()
             print(f"     Only {len(resolved)} symptom(s) recognised.")
             print(f"     Please add at least {needed} more for a reliable result.")
-            print(f"     More symptoms = better suggestions.")
+            print("     More symptoms = better suggestions.")
             print()
             print()
-            print(f"  Type your symptoms separated by commas.")
-            print(f"  Examples:")
-            print(f"    fever, headache, stiff neck")
-            print(f"    yellow skin, nausea, loss of appetite")
-            print(f"    itchy, skin rash, nodal skin eruptions")
+            print("  Type your symptoms separated by commas.")
+            print("  Examples:")
+            print("    fever, headache, stiff neck")
+            print("    yellow skin, nausea, loss of appetite")
+            print("    itchy, skin rash, nodal skin eruptions")
             print()
-            print(f"  Commands:  'list of symptoms', 's' — show all symptoms")
-            print(f"             'quit','stop','^Z' — exit")
+            print("  Commands:  'list of symptoms', 's' — show all symptoms")
+            print("             'quit','stop','^Z' — exit")
             print()
             continue
 

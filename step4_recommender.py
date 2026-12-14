@@ -13,8 +13,8 @@ How it works:
   4. The top-ranked disease(s) determine the recommended specialty.
 """
 
-import pandas as pd
 import numpy as np
+import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 
 #  Load preprocessed data 
