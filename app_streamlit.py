@@ -14,9 +14,10 @@ Reuses the existing engine — no matching logic is duplicated here:
 """
 
 import streamlit as st
-from styles import get_css
-from resolver import resolve_all, get_all_completion_candidates
+
+from resolver import get_all_completion_candidates, resolve_all
 from step4_recommender import recommend
+from styles import get_css
 
 st.set_page_config(page_title="Doctor Specialty Recommender", layout="centered")
 st.markdown(get_css(), unsafe_allow_html=True)

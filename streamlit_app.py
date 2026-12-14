@@ -1,7 +1,7 @@
 import streamlit as st
 
 # Import the exact components from your backend logic files
-from resolver import resolve_all, get_all_completion_candidates
+from resolver import get_all_completion_candidates, resolve_all
 from step4_recommender import recommend
 
 # ==========================================

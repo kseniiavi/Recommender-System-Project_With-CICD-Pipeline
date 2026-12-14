@@ -9,13 +9,14 @@ Resolution pipeline (in order):
   5. Fail gracefully — tell the user what we couldn't resolve + suggestions
 """
 
-from rapidfuzz import process, fuzz
-from synonyms import SYNONYMS
+import os
 
 #  Load valid symptom names once at import time 
 # (This module is imported by the interactive app and the recommender)
 import pandas as pd
-import os
+from rapidfuzz import fuzz, process
+
+from synonyms import SYNONYMS
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _SW_PATH = os.path.join(_HERE, "Symptom_Weights.csv")
