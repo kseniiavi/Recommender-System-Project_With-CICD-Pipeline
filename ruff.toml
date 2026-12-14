@@ -1,0 +1,11 @@
+# Ruff configuration — pinned so the pipeline behaves identically on every machine.
+line-length = 100
+
+[lint]
+# E4/E7/E9 = core pycodestyle errors, F = pyflakes (unused imports, duplicate keys,
+# undefined names), I = import sorting
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.isort]
+# our own modules, so they are grouped separately from third-party packages
+known-first-party = ["resolver", "synonyms", "styles", "step4_recommender"]
