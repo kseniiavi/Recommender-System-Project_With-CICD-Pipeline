@@ -1,5 +1,2 @@
 venv/
 .venv/
-disease_profiles.csv
-specialty_map_clean.csv
-weight_lookup.txt
