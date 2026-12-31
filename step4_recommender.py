@@ -18,7 +18,7 @@ import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 
 #  Load preprocessed data 
-#disease_profiles = pd.read_csv("disease_profiles.csv", index_col="Disease")
+disease_profiles = pd.read_csv("disease_profiles.csv", index_col="Disease")
 specialty_map    = pd.read_csv("specialty_map_clean.csv")
 weight_lookup    = {}
 with open("weight_lookup.txt") as f:
